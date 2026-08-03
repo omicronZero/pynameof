@@ -50,6 +50,7 @@ class X:
     @property
     def x(self) -> int: ...
 
+
 print(X)  # prints "<class '[...].X'>"
 print(X.x)  # prints '<property object at 0x[...]>'
 ```
