@@ -1,5 +1,5 @@
 # install requirements
-pip install sphinx pydata-sphinx-theme --upgrade --quiet
+pip install sphinx pydata-sphinx-theme setuptools_scm --upgrade --quiet
 
 # delete previous versions
 rm -rf docs/build
