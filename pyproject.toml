@@ -4,29 +4,24 @@ requires = ["setuptools", "setuptools.scm"]
 build-backend = "setuptools.build_meta"
 
 [project]
-# TODO: adjust python_ci_base. This name *must* match your package's name on PyPI and TestPyPI if you're deploying to them
-name = "python_ci_base"
+name = "pynameof"
 
 # the version is automatically determined using setuptools.scm
 dynamic = ["version"]
 
-# TODO: adjust description
 description = ""
 readme = "README.md"
 requires-python = ">=3.14"
 license-files = ["LICEN[CS]E"]
-# TODO: adjust keywords
-keywords = []
+keywords = ['pynameof', 'nameof', 'name']
 
-# TODO: adjust dependencies
 dependencies = [
 ]
 
 # see https://pypi.org/classifiers/
 classifiers = [
-    "Development Status :: 2 - Pre-Alpha",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
-    "Topic :: Software Development :: Build Tools",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3 :: Only",
@@ -57,11 +52,7 @@ python_version = "3.14"
 strict = true
 
 [tool.setuptools]
-packages = ["python_ci_base"]
+packages = ["pynameof"]
 
 # configurations for setuptools-scm. This section is required for the project to be built correctly
 [tool.setuptools_scm]
-
-# TODO: You can provide the entry points into your app, here
-# [project.scripts]
-# app = "python_ci_base.app:main"

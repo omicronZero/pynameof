@@ -37,8 +37,7 @@ def extract_info(*path: str, default: str = '') -> Any:
     return current
 
 
-# TODO: adjust copyright and optionally the other fields below. Use '\xa9' for the copyright sign
-copyright = ''
+copyright = '\xa9 Josef Mayr 2026'
 
 project = extract_info('project', 'name')
 authors = extract_info('project', 'authors')

@@ -6,8 +6,7 @@ rm -rf docs/build
 rm -rf docs/source/_autogen
 
 # build ReST from source
-# TODO: replace python_ci_base
-sphinx-apidoc -o docs/source/_autogen python_ci_base
+sphinx-apidoc -o docs/source/_autogen pynameof
 
 # build documentation from ReST
 sphinx-build -M html docs/source docs/build
