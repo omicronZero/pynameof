@@ -50,8 +50,8 @@ def nameof(
         default, this parameter is `True` if `strip_modules` is `None` and `False` otherwise.
     :param strip_main: Set to `True` to strip the `__main__` module (e.g., `__main__.X` becomes `X`). By default, this
         parameter is `True` if `strip_modules` is `None` and `False` otherwise.
-    :param strip_modules: Set either to a callback that defines a filter for modules to strip or to a single module or an
-        iterable of modules to strip.
+    :param strip_modules: Set either to a callback that defines a filter for modules to strip or to a single module or
+        an iterable of modules to strip.
     :return: The name of the object.
     """
 
