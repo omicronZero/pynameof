@@ -9,7 +9,7 @@ name = "pynameof"
 # the version is automatically determined using setuptools.scm
 dynamic = ["version"]
 
-description = ""
+description = "Retrieve the name of classes, functions, and properties."
 readme = "README.md"
 requires-python = ">=3.14"
 license-files = ["LICEN[CS]E"]
